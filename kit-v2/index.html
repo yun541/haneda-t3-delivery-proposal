@@ -1209,6 +1209,76 @@ html.pres.ui .pctl{opacity:1}
   }
 }
 
+/* Campaign line illustration in the original Yamaya cover SVG slot. */
+.x-kcover .cv-main {
+  width: 750px;
+}
+.x-kcover .cv-main .subt {
+  max-width: 660px;
+}
+.x-cover-route,
+.x-cover-guide,
+.x-cover-case,
+.x-cover-ring {
+  fill: none;
+  stroke: white;
+}
+.x-cover-route {
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 2 12;
+}
+.x-cover-guide {
+  stroke-width: 1.3;
+  stroke-dasharray: 3 9;
+  opacity: .32;
+}
+.x-cover-case {
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.x-cover-ring {
+  stroke-width: 1.4;
+  opacity: .32;
+}
+.x-cover-dot,
+.x-cover-pill {
+  fill: white;
+}
+.x-cover-node {
+  fill: var(--blue);
+  stroke: white;
+  stroke-width: 3;
+}
+.x-cover-word {
+  fill: white;
+  font-size: 23px;
+  font-weight: 700;
+}
+.x-cover-word.on-pill {
+  fill: var(--blue);
+  font-size: 19px;
+}
+html[data-lang="ko"] .x-cover-ja,
+html[data-lang="ja"] .x-cover-ko {
+  display: none;
+}
+@media (max-width:1099px) {
+  html:not(.pres) .x-kcover .cv-main {
+    width: auto;
+  }
+  html:not(.pres) .x-kcover .x-cover-art {
+    margin-top: 0;
+  }
+  html:not(.pres) .x-cover-word {
+    font-size: 28px;
+  }
+  html:not(.pres) .x-cover-word.on-pill {
+    font-size: 20px;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -1225,15 +1295,15 @@ html.pres.ui .pctl{opacity:1}
 <div class="prot"><k>가로로 돌리면 더 크게 보입니다</k><j>横向きにすると大きく表示されます</j></div>
 <main class="deck" id="deck">
 <!--S00-->
-<section class="slide cover" data-pattern="cover">
+<section class="slide cover x-kcover" data-pattern="cover">
   <svg class="cv-dots" aria-hidden="true"><defs><pattern id="cvd" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="1.6" fill="#fff"/></pattern></defs><rect width="100%" height="100%" fill="url(#cvd)"/></svg>
   <svg class="sig" viewBox="0 -8 309 56" aria-label="FLYING" fill="#fff"><rect x="210.78" y="4.63" width="6.24" height="39.69"/><path d="M138.82,38.08V4.63h-6.24v35.43c0,2.35,1.9,4.25,4.25,4.25h23.86v-1.98c0-2.35-1.9-4.25-4.25-4.25h-17.62Z"/><path d="M262.71,4.63v36.57c0,1.72-1.4,3.12-3.12,3.12h-8.13c-1.41,0-2.65-.95-3.01-2.31l-8.64-32.27h-2.32v30.33c0,2.35-1.9,4.25-4.25,4.25h-1.99V7.75c0-1.72,1.4-3.12,3.12-3.12h8.15c1.41,0,2.65.95,3.01,2.31l8.64,32.27h2.3V8.89c0-2.35,1.9-4.25,4.25-4.25h1.99Z"/><path d="M116.19,16.96h-23.86c-2.35,0-4.25,1.9-4.25,4.25v23.11h6.24v-21.12h17.62c2.35,0,4.25-1.9,4.25-4.25v-1.98Z"/><path d="M103.34-7.6h1.98c2.35,0,4.25,1.91,4.25,4.25v26.45h-1.98c-2.35,0-4.25-1.91-4.25-4.25V-7.6h0Z" transform="translate(114.21 -98.71) rotate(90)"/><polygon points="190.64 4.63 183.85 15.55 180.73 20.57 177.61 15.55 170.82 4.63 163.5 4.63 177.07 26.48 177.61 27.36 177.61 44.32 183.85 44.32 183.85 27.36 184.39 26.48 197.96 4.63 190.64 4.63"/><path d="M308.58,25.15v14.92c0,2.35-1.9,4.25-4.25,4.25h-21.48c-2.35,0-4.25-1.9-4.25-4.25V8.89c0-2.35,1.9-4.25,4.25-4.25h23.09v5.1h-21.1v29.48h17.5v-12.08h-6.55c-2.35,0-4.25-1.9-4.25-4.25v-1.99h12.79c2.35,0,4.25,1.9,4.25,4.25Z"/><path d="M27.16,45.2l-1.77,1.77c-1.63,1.63-4.26,1.63-5.89,0l-1.54-1.54-4.71-4.71L0,27.46l1.76-1.76c1.63-1.63,4.26-1.63,5.89,0l10.31,10.31,9.2,9.2Z"/><path d="M49.66,4.3l-21.02,21.02,4.71,4.71L55.56,7.83c2.48-2.48,6.5-2.48,8.98,0h0s-30.06,30.06-30.06,30.06l-4.49-4.49-4.71-4.71-5.85-5.85c-1.63-1.63-4.26-1.63-5.89,0l-1.77,1.77,18,18,1.76,1.76c1.63,1.63,4.26,1.63,5.89,0l1.77-1.77L71.6,10.18c1.3-1.3,1.3-3.41,0-4.71l-1.17-1.17c-5.74-5.74-15.03-5.74-20.77,0Z"/></svg>
   <div class="cv-to"><k>게이큐 전철 귀중</k><j>京浜急行電鉄株式会社 御中</j></div>
-  <svg class="cv-art" viewBox="0 0 700 780" aria-hidden="true"><path d="M114 392H235 C371 392 400 222 508 222H595 M235 392 C371 392 400 562 508 562H595" fill="none" stroke="#A3C9FF" stroke-width="2"/><circle cx="114" cy="392" r="5" fill="#fff"/><circle cx="235" cy="392" r="5" fill="#fff"/><circle cx="595" cy="222" r="5" fill="#fff"/><circle cx="595" cy="562" r="5" fill="#fff"/></svg>
+  <svg class="cv-art x-cover-art x-case-a" viewBox="0 0 700 780" aria-hidden="true"><path class="x-cover-guide" d="M87 204 C270 123 462 186 563 389"/><path class="x-cover-guide" d="M87 226 C299 167 420 291 530 532"/><path class="x-cover-route" d="M104 205 C316 111 489 214 551 452"/><circle class="x-cover-ring" cx="104" cy="205" r="24"/><circle class="x-cover-dot" cx="104" cy="205" r="8"/><circle class="x-cover-node" cx="384" cy="222" r="9"/><circle class="x-cover-ring" cx="552" cy="535" r="124"/><circle class="x-cover-ring" cx="552" cy="535" r="96"/><circle class="x-cover-ring" cx="552" cy="535" r="72"/><g class="x-cover-case" transform="translate(552 535) scale(1.1)"><rect x="-35" y="-39" width="70" height="82" rx="11"/><path d="M-12 -39v-13a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4v13m-25 15v50m26-50v50"/><circle cx="-22" cy="49" r="4"/><circle cx="22" cy="49" r="4"/></g><g><text class="x-cover-word" x="100" y="160" text-anchor="middle"><tspan class="x-cover-ko">네이버 검색</tspan><tspan class="x-cover-ja">NAVER検索</tspan></text></g><g><rect class="x-cover-pill" x="317.5" y="158" width="145" height="35" rx="17.5"/><text class="x-cover-word on-pill" x="390" y="181" text-anchor="middle"><tspan class="x-cover-ko">플라잉 트립</tspan><tspan class="x-cover-ja">Flying Trip</tspan></text></g><g><text class="x-cover-word" x="552" y="703" text-anchor="middle"><tspan class="x-cover-ko">짐배송 이용</tspan><tspan class="x-cover-ja">荷物配送を利用</tspan></text></g></svg>
   <div class="cv-main">
     <div class="eyebrow num">HANEDA T3 BAGGAGE DELIVERY</div>
-    <h1><k>하네다 T3 짐배송을<br><em>한국 여행자의 예약으로</em></k><j>羽田T3の手荷物配送を<br><em>韓国人旅行者の予約へ</em></j></h1>
-    <p class="subt"><k>네이버에서 짐을 검색한 여행자를<br>플라잉 트립 예약으로 연결합니다.</k><j>NAVERで荷物を調べる旅行者を<br>Flying Tripでの予約につなぎます。</j></p>
+    <h1><k>하네다 T3 짐배송<br><em>검색에서 예약으로</em></k><j>羽田T3の荷物配送<br><em>検索から予約へ</em></j></h1>
+    <p class="subt"><k>플라잉 트립으로 양방향 수요를 확인하는 6개월 제안</k><j>Flying Tripで双方向の需要を検証する6か月の提案</j></p>
   </div>
   <div class="cv-foot"><span><k>주식회사 FLYING JAPAN</k><j>株式会社FLYING JAPAN</j></span><i></i><span class="num">2026.12.08</span></div>
 </section>
