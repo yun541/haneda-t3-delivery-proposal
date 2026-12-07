@@ -1304,6 +1304,45 @@ html[data-lang="ja"] .x-cover-ko {
   margin-top: 12px;
 }
 
+/* The compare cards lead with the plan name and keep the total beside it. */
+[data-pattern="ab-compare"] .pc .plab {
+  padding: 0;
+  margin-bottom: 17px;
+  background: transparent;
+  color: inherit;
+  line-height: 1.05;
+  letter-spacing: -.03em;
+  white-space: nowrap;
+}
+[data-pattern="ab-compare"] .plab strong {
+  font-size: 60px;
+  font-weight: 800;
+}
+[data-pattern="ab-compare"] .plab span {
+  margin-inline-start: 14px;
+  font-size: 26px;
+  font-weight: 700;
+}
+[data-pattern="ab-compare"] .pc.a .plab span {
+  color: var(--sub);
+}
+[data-pattern="ab-compare"] .pc.b .plab span {
+  color: var(--blue-50);
+}
+@media (max-width:1099px) {
+  html:not(.pres) [data-pattern="ab-compare"] .pc .plab {
+    padding: 0;
+    margin-bottom: 12px;
+  }
+  html:not(.pres) [data-pattern="ab-compare"] .plab strong {
+    font-size: 39px;
+  }
+  html:not(.pres) [data-pattern="ab-compare"] .plab span {
+    margin-inline-start: 9px;
+    font-size: 20px;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -1513,14 +1552,14 @@ html[data-lang="ja"] .x-cover-ko {
   <h2><k>같은 6개월, 신청 경로가 다릅니다</k><j>同じ6か月、申込先が変わります</j></h2>
   <div class="ab2">
     <div class="pc a">
-      <div class="plab"><k>A안 · 70만 엔</k><j>A案・70万円</j></div>
+      <div class="plab"><k><strong>A안</strong> <span>70만 엔</span></k><j><strong>A案</strong> <span>70万円</span></j></div>
       <div class="pn"><k>콘텐츠 중심</k><j>コンテンツで集客</j></div>
       <div class="cn"><k>검색·카페 콘텐츠 제작과 집행</k><j>検索記事・カフェ投稿の制作と配信</j></div>
       <p class="eff"><k>방향별 ecbo 공식 신청으로 연결</k><j>方向別のecbo公式申込へ</j></p>
       <div class="fit"><b><k>6월에 받는 결과</k><j>6月に得られる結果</j></b><k>콘텐츠별 공식 신청 링크 클릭을 확인</k><j>記事別に公式申込リンクのクリックを確認</j></div>
     </div>
     <div class="pc b"><span class="bbadge"><k>기본 제안</k><j>基本提案</j></span>
-      <div class="plab"><k>B안 · 100만 엔</k><j>B案・100万円</j></div>
+      <div class="plab"><k><strong>B안</strong> <span>100만 엔</span></k><j><strong>B案</strong> <span>100万円</span></j></div>
       <div class="pn"><k>트립 예약 페이지 구축</k><j>Trip予約ページを構築</j></div>
       <div class="cn"><k>콘텐츠를 읽은 여행자가 트립으로 바로 이동</k><j>記事から旅行者がそのままTripへ</j></div>
       <p class="eff"><k>이용일·방향·짐을 선택해 한국어로 신청</k><j>利用日・方向・荷物を選び韓国語で申込</j></p>
